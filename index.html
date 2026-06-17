@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speedway Hub Rivne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+  <header>
+    <div class="logo">Speedway Hub Rivne</div>
+    <nav>
+      <a class="active" href="index.html">Головна</a>
+      <a href="races.html">Заїзди</a>
+      <a href="tickets.html">Квитки</a>
+      <a href="news.html">Новини</a>
+      <a href="profile.html">Профіль</a>
+    </nav>
+    <button id="themeToggle" aria-label="Перемкнути тему">Тема</button>
+  </header>
+
+  <main>
+    <section class="hero home-hero">
+      <div class="hero-content">
+        <p class="eyebrow" id="todayLabel">Актуально</p>
+        <h1>Статистика спідвейних гонок Рівного</h1>
+        <p>Слідкуйте за календарем заїздів, результатами, квитками, новинами, гонщиками та сезонною статистикою рівненського спідвею.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tickets.html">Купити квиток</a>
+          <a class="btn secondary" href="races.html">Переглянути заїзди</a>
+        </div>
+      </div>
+      <div class="hero-photo-card">
+        <div class="photo-placeholder">Rivne Speedway</div>
+        <p class="muted">Головний екран показує найближчу гонку, доступні квитки та найважливіші оновлення сезону.</p>
+      </div>
+    </section>
+
+    <section class="grid dashboard-grid">
+      <div class="scoreboard">
+        <h2>Найближча гонка</h2>
+        <p class="large-text" id="homeNextRace">Завантаження...</p>
+        <p id="countdown">Зворотний відлік</p>
+      </div>
+      <div class="scoreboard">
+        <h2>Останній результат</h2>
+        <p class="large-text">Рівне 45 : 38 Київ</p>
+        <p class="muted">Результат використовується для аналізу форми команди та гонщиків.</p>
+      </div>
+      <div class="scoreboard">
+        <h2>Квитки</h2>
+        <p class="large-text"><span id="homeTicketsLeft">0</span> доступно</p>
+        <p class="muted">Загальна кількість: <span id="homeTicketsTotal">0</span></p>
+      </div>
+    </section>
+
+    <section class="stats">
+      <h2>Статистика сезону</h2>
+      <div class="stats-row">
+        <div class="stat-card">Заїздів <span id="racesCount">120</span></div>
+        <div class="stat-card">Очки клубу <span id="points">356</span></div>
+        <div class="stat-card">Найкращий час <span id="bestTime">58.23 сек</span></div>
+        <div class="stat-card">Продано квитків <span id="soldTicketsHome">0</span></div>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <article class="card">
+        <h2>Що таке спідвей</h2>
+        <p>Спідвей — це мотоперегони на овальному треку, де важливими є старт, швидкість реакції, проходження віражів і стабільність гонщика протягом усіх заїздів.</p>
+      </article>
+      <article class="card">
+        <h2>Що показує статистика</h2>
+        <p>Статистика допомагає порівнювати результати команди, кількість очок гонщиків, відвідуваність, продаж квитків, перемоги та найкращий час проходження треку.</p>
+      </article>
+    </section>
+
+    <section class="news-preview">
+      <div class="section-head">
+        <h2>Актуальні новини</h2>
+        <a href="news.html">Усі новини</a>
+      </div>
+      <div id="homeNewsList" class="news-grid"></div>
+    </section>
+  </main>
+
+  <footer>© 2026 Speedway Hub Rivne | Статистика, заїзди та квитки</footer>
+  <script src="script.js"></script>
+</body>
+</html>
